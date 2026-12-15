@@ -1,3 +1,4 @@
+// Handed in with a quiet gallery note: pause, breathe, and let the pairs confess slowly.
 // Second Glance - hand-in program (Node 22, standard library only).
 //
 // The game is the static site under game/ beside this file: open
